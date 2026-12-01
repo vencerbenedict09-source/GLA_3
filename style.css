@@ -1,0 +1,62 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+/* Game title */
+h1 {
+    color: #333;
+}
+
+/* Game board */
+#gameBoard {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(6, 100px);
+    gap: 5px;
+    justify-content: center;
+    background-color: #333;
+    padding: 10px;
+    width: fit-content;
+    margin: 20px auto;
+}
+
+/* Each space on the board */
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 50%;
+    font-size: 55px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Player X */
+.cell.X {
+    color: red;
+}
+
+/* Player O */
+.cell.O {
+    color: blue;
+}
+
+/* Restart button */
+#restartButton {
+    padding: 10px 25px;
+    font-size: 16px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Change button color when hovering */
+#restartButton:hover {
+    background-color: #555;
+}
